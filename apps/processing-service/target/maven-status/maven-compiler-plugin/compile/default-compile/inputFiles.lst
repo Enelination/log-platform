@@ -1,0 +1,7 @@
+/Users/enel/Projects/log-platform/apps/processing-service/src/main/java/com/logplatform/processing/ProcessingServiceApplication.java
+/Users/enel/Projects/log-platform/apps/processing-service/src/main/java/com/logplatform/processing/consumer/KafkaConsumerService.java
+/Users/enel/Projects/log-platform/apps/processing-service/src/main/java/com/logplatform/processing/consumer/KafkaConsumerServiceImpl.java
+/Users/enel/Projects/log-platform/apps/processing-service/src/main/java/com/logplatform/processing/entity/LogEntry.java
+/Users/enel/Projects/log-platform/apps/processing-service/src/main/java/com/logplatform/processing/repository/LogRepository.java
+/Users/enel/Projects/log-platform/apps/processing-service/src/main/java/com/logplatform/processing/service/ProcessingService.java
+/Users/enel/Projects/log-platform/apps/processing-service/src/main/java/com/logplatform/processing/service/impl/ProcessingServiceImpl.java

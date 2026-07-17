@@ -1,0 +1,6 @@
+/Users/enel/Projects/log-platform/apps/query-service/src/main/java/com/logplatform/query/QueryServiceApplication.java
+/Users/enel/Projects/log-platform/apps/query-service/src/main/java/com/logplatform/query/controller/LogQueryController.java
+/Users/enel/Projects/log-platform/apps/query-service/src/main/java/com/logplatform/query/entity/LogEntry.java
+/Users/enel/Projects/log-platform/apps/query-service/src/main/java/com/logplatform/query/repository/LogRepository.java
+/Users/enel/Projects/log-platform/apps/query-service/src/main/java/com/logplatform/query/service/QueryService.java
+/Users/enel/Projects/log-platform/apps/query-service/src/main/java/com/logplatform/query/service/impl/QueryServiceImpl.java

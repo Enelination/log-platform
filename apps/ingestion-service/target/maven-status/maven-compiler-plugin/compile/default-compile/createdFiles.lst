@@ -1,0 +1,6 @@
+com/logplatform/ingestion/controller/LogController.class
+com/logplatform/ingestion/IngestionServiceApplication.class
+com/logplatform/ingestion/producer/KafkaProducerService.class
+com/logplatform/ingestion/producer/KafkaProducerServiceImpl.class
+com/logplatform/ingestion/service/impl/LogServiceImpl.class
+com/logplatform/ingestion/service/LogService.class

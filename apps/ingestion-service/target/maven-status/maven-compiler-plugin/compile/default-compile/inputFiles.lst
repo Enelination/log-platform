@@ -1,0 +1,6 @@
+/Users/enel/Projects/log-platform/apps/ingestion-service/src/main/java/com/logplatform/ingestion/IngestionServiceApplication.java
+/Users/enel/Projects/log-platform/apps/ingestion-service/src/main/java/com/logplatform/ingestion/controller/LogController.java
+/Users/enel/Projects/log-platform/apps/ingestion-service/src/main/java/com/logplatform/ingestion/producer/KafkaProducerService.java
+/Users/enel/Projects/log-platform/apps/ingestion-service/src/main/java/com/logplatform/ingestion/producer/KafkaProducerServiceImpl.java
+/Users/enel/Projects/log-platform/apps/ingestion-service/src/main/java/com/logplatform/ingestion/service/LogService.java
+/Users/enel/Projects/log-platform/apps/ingestion-service/src/main/java/com/logplatform/ingestion/service/impl/LogServiceImpl.java

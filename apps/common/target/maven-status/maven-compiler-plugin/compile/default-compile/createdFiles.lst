@@ -1,0 +1,4 @@
+com/logplatform/common/constants/KafkaTopics.class
+com/logplatform/common/enums/LogLevel.class
+com/logplatform/common/dto/LogRequest.class
+com/logplatform/common/enums/Environment.class

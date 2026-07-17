@@ -1,0 +1,23 @@
+apiVersion: v1
+kind: ConfigMap
+
+metadata:
+  name: processing-config
+  namespace: log-platform
+
+data:
+  SPRING_PROFILES_ACTIVE: "dev"
+
+  SERVER_PORT: "8081"
+
+  SPRING_KAFKA_BOOTSTRAP_SERVERS: "log-cluster-kafka-bootstrap.kafka.svc:9092"
+
+  SPRING_DATASOURCE_URL: "jdbc:postgresql://postgres-postgresql.postgres.svc.cluster.local:5432/logplatform"
+
+  SPRING_DATASOURCE_USERNAME: "loguser"
+
+  SPRING_DATASOURCE_PASSWORD: "logpassword"
+
+  SPRING_REDIS_HOST: "redis-master.redis.svc.cluster.local"
+
+  SPRING_REDIS_PORT: "6379"

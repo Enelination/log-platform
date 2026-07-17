@@ -1,0 +1,7 @@
+com/logplatform/query/entity/LogEntry$LogEntryBuilder.class
+com/logplatform/query/repository/LogRepository.class
+com/logplatform/query/QueryServiceApplication.class
+com/logplatform/query/entity/LogEntry.class
+com/logplatform/query/controller/LogQueryController.class
+com/logplatform/query/service/QueryService.class
+com/logplatform/query/service/impl/QueryServiceImpl.class

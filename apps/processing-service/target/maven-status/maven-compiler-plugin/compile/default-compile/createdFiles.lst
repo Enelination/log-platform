@@ -1,0 +1,8 @@
+com/logplatform/processing/service/impl/ProcessingServiceImpl.class
+com/logplatform/processing/entity/LogEntry.class
+com/logplatform/processing/ProcessingServiceApplication.class
+com/logplatform/processing/consumer/KafkaConsumerService.class
+com/logplatform/processing/entity/LogEntry$LogEntryBuilder.class
+com/logplatform/processing/service/ProcessingService.class
+com/logplatform/processing/consumer/KafkaConsumerServiceImpl.class
+com/logplatform/processing/repository/LogRepository.class
